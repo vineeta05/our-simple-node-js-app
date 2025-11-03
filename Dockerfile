@@ -1,5 +1,5 @@
-# Base image from Docker Hub
-FROM node:alpine3.10
+# Base image
+FROM node:20-alpine
 
 # Create app directory
 RUN mkdir /app
@@ -14,7 +14,7 @@ RUN npm install
 # Copy all app files
 COPY . /app
 
-# Expose the port (OpenShift default)
+# Expose port 8080
 EXPOSE 8080
 
 # Start the server
